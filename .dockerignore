@@ -1,0 +1,324 @@
+.git
+.DS_Store
+
+# OCaml
+_build/
+*.merlin
+
+# Rust
+target/
+
+# Go
+vendor/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# reference: https://dockerignore.com/
+# ==============================================================================
+# Created by https://dockerignore.com/
+# OS TEMPLATE for macOS
+# Website: https://www.apple.com/macos/
+# Repository: https://github.com/ronald2wing/.dockerignore
+# ==============================================================================
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# TEMPLATE OVERVIEW & USAGE NOTES
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# • TEMPLATE TYPE: OS TEMPLATE
+# • PURPOSE: macOS-specific patterns
+# • DESIGN PHILOSOPHY: macOS-specific only
+# • COMBINATION GUIDANCE: Combine with framework/language templates
+# • SECURITY CONSIDERATIONS: Use common/security.dockerignore for security
+# • BEST PRACTICES: Follow security guidelines
+# • OFFICIAL SOURCES: macOS development patterns and best practices
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# System Files
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/.fseventsd/
+**/.Spotlight-V100/
+**/.Trashes/
+**/__MACOSX/
+
+._*
+.DS_Store
+.DS_Store?
+.Spotlight-V100
+.Trashes
+
+*~
+~$*
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Cache & Temp
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+*.temp
+*.tmp
+
+# ==============================================================================
+# Created by https://dockerignore.com/
+# IDE TEMPLATE for Vim
+# Website: https://www.vim.org/
+# Repository: https://github.com/vim/vim
+# ==============================================================================
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# TEMPLATE OVERVIEW & USAGE NOTES
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# • TEMPLATE TYPE: IDE TEMPLATE
+# • PURPOSE: Vim-specific patterns
+# • DESIGN PHILOSOPHY: Vim-specific only
+# • COMBINATION GUIDANCE: Combine with framework/language templates
+# • SECURITY CONSIDERATIONS: Use common/security.dockerignore for security
+# • BEST PRACTICES: Review for sensitive data
+# • OFFICIAL SOURCES: https://www.vim.org/docs.php
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Configuration & Cache
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/.nvim/
+**/.spell/
+**/.undo/
+**/.vim/
+**/nvim/
+**/pack/
+**/view/
+
+.*.undo
+.*.un~
+.netrwhist
+.nviminfo
+.shada
+.swo
+.swp
+.viminfo
+.vimrc
+
+*.fold
+*.nvim
+*.nviminfo
+*.shada
+*.spl
+*.sug
+*.undo
+*.view
+*.vim
+*.viminfo
+*.vimrc
+
+nviminfo
+
+# ==============================================================================
+# Created by https://dockerignore.com/
+# IDE TEMPLATE for Visual Studio Code
+# Website: https://code.visualstudio.com/
+# Repository: https://github.com/microsoft/vscode
+# ==============================================================================
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# TEMPLATE OVERVIEW & USAGE NOTES
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# • TEMPLATE TYPE: IDE TEMPLATE
+# • PURPOSE: VS Code-specific patterns
+# • DESIGN PHILOSOPHY: VS Code-specific only
+# • COMBINATION GUIDANCE: Combine with framework/language templates
+# • SECURITY CONSIDERATIONS: Use common/security.dockerignore for security
+# • BEST PRACTICES: Review for sensitive data
+# • OFFICIAL SOURCES: https://code.visualstudio.com/docs
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Logs
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/.vscode/logs/
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Testing
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/.vscode/coverage/
+**/.vscode/test-results/
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Configuration & Cache
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/.vscode/extensions/
+**/.vscode/history/
+**/.vscode/profiles/
+**/.vscode/remote/
+**/.vscode/snippets/
+**/.vscode/user-data/
+.vscode/argv.json
+
+.vscode/extension-*
+.vscode/machineid
+.vscode/remote-*
+.vscode/serverdata
+.vscode/state.vscdb
+!.vscode/*.code-snippets
+
+# ==============================================================================
+# Created by https://dockerignore.com/
+# LANGUAGE TEMPLATE for Go
+# Website: https://go.dev/
+# Repository: https://github.com/golang/go
+# ==============================================================================
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# TEMPLATE OVERVIEW & USAGE NOTES
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# • TEMPLATE TYPE: LANGUAGE TEMPLATE
+# • PURPOSE: Go-specific patterns for Docker builds
+# • DESIGN PHILOSOPHY: Contains only Go-specific patterns (no security patterns)
+# • COMBINATION GUIDANCE: Combine with framework or common templates as needed
+# • SECURITY CONSIDERATIONS: Does NOT include security patterns (use common/security.dockerignore)
+# • BEST PRACTICES: Combine with security template for complete protection
+# • OFFICIAL SOURCES: Go community patterns and Docker best practices
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Build Artifacts
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/_output/
+**/out/
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Cache & Temporary
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+go.mod~
+go.sum~
+
+*.exe~
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Dependencies
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/.gocache/
+**/go/pkg/include/
+**/go/pkg/mod/
+**/go/pkg/sumdb/
+**/go/pkg/tool/
+**/vendor/
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Testing
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/__coverage__/
+
+*.bench
+*.bench.bin
+*.bench.exe
+*.bench.out
+*.block.out
+*.block.prof
+*.cov
+*.cover
+*.coverprofile
+*.cpu.out
+*.cpu.prof
+*.mem.out
+*.mem.prof
+*.mutex.out
+*.mutex.prof
+*.pprof
+*.pprof.bin
+*.pprof.gz
+*.pprof.out
+*.prof
+*.spec.go
+*.test
+*.test.bin
+*.test.exe
+*.test.go
+*.test.out
+*.trace
+*.trace.out
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Tools & Configuration
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+go.work
+go.work.sum
+
+# ==============================================================================
+# Created by https://dockerignore.com/
+# LANGUAGE TEMPLATE for Rust
+# Website: https://www.rust-lang.org/
+# Repository: https://github.com/rust-lang/rust
+# ==============================================================================
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# TEMPLATE OVERVIEW & USAGE NOTES
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# • TEMPLATE TYPE: LANGUAGE TEMPLATE
+# • PURPOSE: Rust-specific patterns for Docker builds
+# • DESIGN PHILOSOPHY: Contains only Rust-specific patterns (no security patterns)
+# • COMBINATION GUIDANCE: Combine with framework or common templates as needed
+# • SECURITY CONSIDERATIONS: Does NOT include security patterns (use common/security.dockerignore)
+# • BEST PRACTICES: Combine with security template for complete protection
+# • OFFICIAL SOURCES: Rust community patterns and Docker best practices
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Build Artifacts
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/target/
+
+*.d
+*.rlib
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Cache & Temporary
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/*.rs.bk
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Dependencies
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/.cargo/git/
+**/.cargo/registry/
+**/vcpkg/
+
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+# Tools & Configuration
+# ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+**/*.dSYM/
+
+
+# Ocaml
+*
+# whitelist: ignore everything except:
+!src
+!static
+!translations
+!scripts
+!demo-repository
+
+!learn-ocaml.opam
+!learn-ocaml.opam.locked
+!learn-ocaml-client.opam
+!learn-ocaml-client.opam.locked
+
+!Makefile
+!dune-project
+!dune
+
+# ignore backup files
+**/*~
