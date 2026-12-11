@@ -11,9 +11,16 @@ RUN apt-get update \
        pkg-config \
        bubblewrap \
        golang-go \
+       bash-completion \
     && rm -rf /var/lib/apt/lists/*
 
+RUN mkdir -p /etc/bash_completion.d \
+    && curl -fsSL https://raw.githubusercontent.com/docker/cli/master/contrib/completion/bash/docker \
+       -o /etc/bash_completion.d/docker
+
 USER opam
+
+RUN echo 'if [ -f /usr/share/bash-completion/bash_completion ]; then source /usr/share/bash-completion/bash_completion; fi' >> /home/opam/.bashrc
 
 RUN opam install -y \
     dune \
