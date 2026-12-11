@@ -1,4 +1,3 @@
-
 FROM ocaml/opam:5.2
 
 USER root
