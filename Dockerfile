@@ -12,11 +12,18 @@ RUN apt-get update \
        bubblewrap \
        golang-go \
        bash-completion \
+       locales \
+    && echo "en_US.UTF-8 UTF-8" > /etc/locale.gen \
+    && locale-gen \
     && rm -rf /var/lib/apt/lists/*
 
 RUN mkdir -p /etc/bash_completion.d \
     && curl -fsSL https://raw.githubusercontent.com/docker/cli/master/contrib/completion/bash/docker \
        -o /etc/bash_completion.d/docker
+
+ENV LANG=en_US.UTF-8
+ENV LANGUAGE=en_US:en
+ENV LC_ALL=en_US.UTF-8
 
 USER opam
 
